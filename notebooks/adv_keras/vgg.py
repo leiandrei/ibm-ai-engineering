@@ -32,7 +32,6 @@ class VGG(Model):
         self.classifer = Dense(10, activation='softmax')
 
     def build(self, inputs):
-
         x = inputs
         for layer in self.layers:
             x = layer(x)

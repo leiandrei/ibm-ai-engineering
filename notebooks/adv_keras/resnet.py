@@ -1,6 +1,7 @@
 from keras.models import Model
 from keras.layers import Conv2D, BatchNormalization, ReLU, Add
 
+# Resnet arch: conv -> batch -> relu -> conv -> batch -> addition -> relu
 class ResNet(Model):
 
     def __init__(self, filters, kernel_size, 
